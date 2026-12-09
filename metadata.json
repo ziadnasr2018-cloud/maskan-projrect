@@ -1,0 +1,6 @@
+{
+  "name": "MASKAN — Feel At Home",
+  "description": "An AI-powered Egyptian accommodation discovery, comparison, and rental management platform for students, professionals, foreign guests, hosts, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
