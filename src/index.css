@@ -61,6 +61,18 @@ html[dir="rtl"] .font-display {
   text-wrap: balance;
 }
 
+html,
+body {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 2L2 10.5h3v9.5h5.5v-5.5h3V20H19v-9.5h3L12 2z' fill='%23C8753D' stroke='%23FFFFFF' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") 12 2, auto;
+}
+
+button,
+a,
+select,
+[role="button"] {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 2L2 10.5h3v9.5h5.5v-5.5h3V20H19v-9.5h3L12 2z' fill='%23B36430' stroke='%23FFFFFF' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E") 12 2, pointer;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
